@@ -1,6 +1,6 @@
 # Single_JS
 
-**Author:** Mo.Life
+**Author:** Mo.Life 
 
 A lightweight Bash utility for performing static reconnaissance against a single JavaScript file served over HTTP(S). It is designed for use during the reconnaissance phase of an authorized web application security assessment or bug bounty engagement, where analysts frequently need to triage client-side JavaScript for hardcoded secrets, internal API endpoints, and third-party data flows.
 
